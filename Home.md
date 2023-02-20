@@ -6,6 +6,12 @@ Simple logo for web page.
 
 https://loading.io/icon/vfw3jt
 
+
+![check-1 1s-200px](https://user-images.githubusercontent.com/8916262/220054598-2e655f13-3b3f-4592-bcff-19664c237460.png)
+
+https://loading.io/icon/dx3a4o
+
+
 © this icon is released under [Loading.io BY License](https://loading.io/license/#by-license).
 
 
